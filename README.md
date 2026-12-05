@@ -57,6 +57,8 @@ python src/train_xgb.py
 
 Causes of the spikes were not tested. The model predicts only "if delivered, will it be late?". Seller and category rates are not adjusted for destination or month. See the final report for the full list.
 
-## Data source
+## Data source and license
 
-Olist Brazilian E-Commerce Public Dataset (Kaggle). Check the dataset's license before reuse.
+Olist Brazilian E-Commerce Public Dataset (Kaggle, by Olist), licensed.
+The raw CSVs are not included. `powerbi/olist_dashboard.pbix` embeds order-level data derived
+from the dataset and is shared under the same license (non-commercial, attribution, share-alike).
