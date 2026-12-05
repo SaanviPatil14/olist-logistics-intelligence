@@ -19,3 +19,10 @@ on its primary key.
 
 Not done: weight analysis in SQL, per-seller spike-month check, PostgreSQL index tuning.
 PostgreSQL features used: percentile_cont, FILTER, window functions, DATE_TRUNC.
+
+## Database setup
+sudo apt-get install -y postgresql postgresql-client
+sudo service postgresql start
+sudo -u postgres psql -c "CREATE USER olist WITH PASSWORD 'olist_dev';"
+sudo -u postgres psql -c "CREATE DATABASE olist OWNER olist;"
+Local throwaway credentials; override with PGUSER / PGPASSWORD / PGDATABASE / PGHOST.
