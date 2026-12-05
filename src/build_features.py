@@ -65,7 +65,7 @@ def main():
     df.loc[df["multi_seller_state"], "seller_state"] = pd.NA   # ambiguous origin
     df["same_state"] = (df["seller_state"] == df["customer_state"]).astype("float")
     df.loc[df["seller_state"].isna(), "same_state"] = pd.NA
-    df["purchase_weekday"] = df["order_purchase_timestamp"].dt.dayofweek
+    df["purchase_weekday"] = df["order_purchase_timestamp"].dt.day_of_week
     df["purchase_hour"] = df["order_purchase_timestamp"].dt.hour
     df["is_late"] = df["is_late"].astype(int)
 

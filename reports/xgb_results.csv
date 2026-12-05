@@ -1,0 +1,3 @@
+model,PR_AUC,ROC_AUC,precision,recall,orders_flagged
+"xgboost, no estimated_days",0.0577,0.563,0.065,0.1471,3215
+"xgboost, with estimated_days",0.0845,0.6745,0.1023,0.2315,3215

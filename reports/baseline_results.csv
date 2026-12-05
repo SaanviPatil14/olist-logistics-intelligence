@@ -1,0 +1,5 @@
+model,PR_AUC,ROC_AUC,precision,recall,orders_flagged
+always on time,0.0442,0.5,0.0,0.0,0
+rule: cross-state,0.0445,0.5031,0.0446,0.6059,19291
+"logreg, no estimated_days",0.0645,0.5916,0.0756,0.171,3215
+"logreg, with estimated_days",0.0972,0.7158,0.117,0.2646,3215
