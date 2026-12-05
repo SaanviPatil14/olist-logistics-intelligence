@@ -7,4 +7,4 @@ scikit-learn
 jupyter
 xgboost
 sqlalchemy
-psycopg2-binarypsycopg2-binary
+psycopg2-binary
